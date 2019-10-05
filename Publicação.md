@@ -1,0 +1,1 @@
+[Link](https://drive.google.com/file/d/0B_OCeC6ob9ZNam9FQUJ1dUF3M0k/view?usp=sharing) do PDF do artigo publicado nos Anais da V Escola Regional de Informática de Mato Grosso - Barra do Garças/MT
