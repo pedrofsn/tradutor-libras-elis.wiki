@@ -1,1 +1,1 @@
-Embora o TCC tenha sido entregue e apresentado, continuo evoluindo o projeto/software com a ajuda da comunidade.
+O TCC foi finalizado, apresentado e entregue em 2014. Mas graças ao auxílio de contribuidores da comunidade de software livre, o projeto continua sendo evoluído.
