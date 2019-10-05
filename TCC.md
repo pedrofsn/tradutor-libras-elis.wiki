@@ -1,0 +1,1 @@
+Trabalho de Conclusão de Curso (TCC) em Sistemas de Informação, concluído em 2014, pela Universidade Federal de Goiás - UFG. Mesmo após apresentação, entrega e término do curso, continuo evoluindo o projeto com a ajuda da comunidade.
